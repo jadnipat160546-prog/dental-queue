@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>DENTAL QUEUE – เจ้าหน้าที่</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="login" id="login" hidden>
+    <form class="card" id="loginForm">
+      <div class="logo" data-brand="logo"></div>
+      <h1 data-brand="name">DENTAL QUEUE</h1>
+      <p class="muted" style="text-align:center">สำหรับเจ้าหน้าที่</p>
+      <label class="f" for="lu">ชื่อผู้ใช้</label><input id="lu" autocomplete="username" required>
+      <label class="f" for="lp">รหัสผ่าน</label><input id="lp" type="password" autocomplete="current-password" required>
+      <button class="btn block">เข้าสู่ระบบ</button>
+    </form>
+  </div>
+  <div class="shell" id="shell" hidden>
+    <aside class="side">
+      <div class="brand"><div class="logo" data-brand="logo"></div><span data-brand="name">DENTAL QUEUE</span></div>
+      <nav id="nav"></nav>
+    </aside>
+    <main class="main"><h2 id="title"></h2><div id="content"></div></main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/html2pdf.js@0.12.1/dist/html2pdf.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

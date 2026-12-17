@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>DENTAL QUEUE – จอเรียกคิว</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body{background:linear-gradient(145deg,var(--primary),var(--dark));color:#fff;min-height:100vh;display:flex;flex-direction:column}
+    .dh{display:flex;align-items:center;gap:2vw;padding:2.2vh 3vw}
+    .dh .logo{width:11vh;height:11vh}
+    .dh h1{margin:0;font-size:4.6vh;line-height:1.2} .dh p{margin:0;font-size:2.6vh}
+    .dh .clock{margin-left:auto;text-align:right;font-size:3.2vh}
+    .dh .clock b{display:block;font-size:6vh;line-height:1.1}
+    .dm{flex:1;display:grid;grid-template-columns:1.8fr 1fr;gap:2.5vw;padding:1vh 3vw 4vh}
+    .box{background:#fff;color:var(--dark);border-radius:4vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2vh}
+    .box .t{font-size:4.2vh;color:var(--muted)}
+    #q{font-size:min(29vh,15vw);font-weight:700;line-height:1.05;color:var(--primary)}
+    #name{font-size:7vh;font-weight:600;min-height:1em}
+    #st{font-size:5.5vh;font-weight:600} #room{font-size:4.5vh}
+    #next div{font-size:10vh;font-weight:700;line-height:1.2;color:var(--primary)}
+    #err{position:fixed;left:2vw;bottom:1vh;font-size:2.2vh;opacity:.85}
+    .flash{animation:fl 1s ease 4}
+    @keyframes fl{50%{background:var(--lav)}}
+    @media(orientation:portrait){.dm{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="dh">
+    <div class="logo" data-brand="logo"></div>
+    <div><h1 data-brand="name">DENTAL QUEUE</h1><p data-brand="facility"></p></div>
+    <div class="clock"><b id="time"></b><span id="date"></span></div>
+  </header>
+  <main class="dm">
+    <section class="box" id="cur">
+      <div class="t">คิวปัจจุบัน</div>
+      <div id="q">---</div><div id="name"></div><div id="st">รอเรียกคิว</div><div id="room"></div>
+    </section>
+    <section class="box"><div class="t">คิวถัดไป</div><div id="next"></div></section>
+  </main>
+  <div id="err"></div>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/display.js"></script>
+</body>
+</html>
